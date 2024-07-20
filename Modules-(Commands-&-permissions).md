@@ -67,3 +67,18 @@ Features related to displaying server information. You can customize the message
 | ------- | --------------- | ----------- |
 | `/broadcast <message>` | `elemental.broadcast` | Broadcasts a message for the whole server. |
 | `/list [page]` | `elemental.list` | Gets a list of the online players. |
+
+## Spawn
+
+Features related to the spawn location and actions to be performed when a player joins or quits the server. You can customize the messages of this module in the `spawn.yml` file.
+
+### Commands
+
+| Command | Permission node | Description |
+| ------- | --------------- | ----------- |
+| `/spawn` | `elemental.spawn` | Teleports a player to the defined spawn point. |
+| `/setspawn [coordinates] [world]` | `elemental.setspawn` | Sets the spawn point of the server. If no coordinates and world are provided, it'll be set on the player's current location. |
+
+### Configuration
+- Use the `spawn_module.spawn.force_on_join` configuration option to toggle whether a player should be automatically teleported to the spawn point when they join the server (value `true`), or if they should stay at their last location before quitting (value `false`).
+- The options `yaw` and `pitch` determine the angle of view of the player when teleporting to the spawn point. You can leave them both at 0 if you wish to have the view angle centered.
