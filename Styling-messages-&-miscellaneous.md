@@ -1,1 +1,1 @@
-minimessage
+Elemental uses [MiniMessage](https://docs.advntr.dev/minimessage/) to style its messages. You can find the full [guide for format](https://docs.advntr.dev/minimessage/format.html) in the official Adventure API website.
