@@ -50,11 +50,11 @@ Features related to the manipulation of player's data. You can customize the mes
 | `/lastdeath [player]` | `elemental.lastdeath` `elemental.lastdeath.others` | Shows the last death location of a player. |
 | `/getpos [player]` | `elemental.getpos` `elemental.getpos.others` | Shows the current coordinates of a player. |
 | `/clearinventory [player]` | `elemental.clearinventory` `elemental.clearinventory.others` | Deletes the inventory of a player. |
-| `/feed [player]` | `elemental.feed` `elemental.feed.others` | Deletes the inventory of a player. |
-| `/heal [player]` | `elemental.heal` `elemental.heal.others` | Deletes the inventory of a player. |
-| `/fly [player]` | `elemental.fly` `elemental.fly.others` | Deletes the inventory of a player. |
-| `/god [player]` | `elemental.god` `elemental.god.others` | Deletes the inventory of a player. |
-| `/speed <amount> [player]` | `elemental.speed` `elemental.speed.others` | Deletes the inventory of a player. |
+| `/feed [player]` | `elemental.feed` `elemental.feed.others` | Sets the food level of a player to the maximum. |
+| `/heal [player]` | `elemental.heal` `elemental.heal.others` | Sets the health level of a player to the maximum. |
+| `/fly [player]` | `elemental.fly` `elemental.fly.others` | Toggles the flight mode of a player. |
+| `/god [player]` | `elemental.god` `elemental.god.others` | Toggles the invulnerability of a player to damage and hostile mobs. |
+| `/speed <amount> [player]` | `elemental.speed` `elemental.speed.others` | Changes the speed of a player (default for walking is `2` and for flying is `1}`. |
 | `/xp <action> <amount> [player]` | `elemental.xp` `elemental.xp.others` | Deletes the inventory of a player. |
 | `/playerinfo [player]` | `elemental.playerinfo` | Deletes the inventory of a player. |
 | `/nick <action> [player/nickname] [player/nickname]` | `elemental.nickname` `elemental.nickname.set.self` `elemental.nickname.get.self` `elemental.nickname.get.others` `elemental.nickname.set.others` `elemental.nickname.get.list` | Deletes the inventory of a player. |
