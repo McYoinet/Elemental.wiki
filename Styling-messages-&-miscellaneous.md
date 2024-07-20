@@ -4,7 +4,7 @@ The following table contains a list of tags and their legacy code for those who 
 
 | MiniMessage tag | Legacy code |
 | --------------- | ----------- |
-| <black> | &0 |
+| `<black>` | &0 |
 | <dark_blue> | &1 |
 | <dark_green> | &2 |
 | <dark_aqua> | &3 |
