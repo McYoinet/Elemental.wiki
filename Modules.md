@@ -69,3 +69,7 @@ Features related to displaying server information. You can customize the message
 | ------- | --------------- | ----------- |
 | `/broadcast <message>` | `elemental.broadcast` | Broadcasts a message for the whole server. |
 | `/list [page]` | `elemental.list` | Gets a list of the online players. |
+
+### Configuration
+
+#### Broadcast sound
