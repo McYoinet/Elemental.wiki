@@ -1,3 +1,5 @@
+## Styling messages
+
 Elemental uses [MiniMessage](https://docs.advntr.dev/minimessage/) to style its messages. You can find the full [guide for format](https://docs.advntr.dev/minimessage/format.html) in the official Adventure API website.
 
 The following table contains a list of tags and their legacy code for those who haven't used MiniMessage's format before.
@@ -36,3 +38,7 @@ There are also new tags that don't correlate with any legacy code. The most basi
 | `<gradient:starting color:ending color>` | Creates a gradient color effect. |
 
 MiniMessage also supports a ton of other features like executing actions on certain events, such as click or hover. Check their guide for format to see its full capabilities.
+
+## Using sounds
+
+You can get a list of the Minecraft sounds and sound sources in this [page](https://www.digminecraft.com/lists/sound_list_pc.php). Remember, it's very important that you set correctly both the sound source (like `BLOCK`) and the sound name (like `block.note_block.pling`) in the configuration sections that require it. If any of those are missing, Elemental won't play the sound correctly or will throw an error in the console.
