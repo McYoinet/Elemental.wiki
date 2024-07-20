@@ -81,4 +81,4 @@ Features related to the spawn location and actions to be performed when a player
 
 ### Configuration
 - Use the `spawn_module.spawn.force_on_join` configuration option to toggle whether a player should be automatically teleported to the spawn point when they join the server (value `true`), or if they should stay at their last location before quitting (value `false`).
-- The options `yaw` and `pitch` determine the angle of view of the player when teleporting to the spawn point. You can leave them both at 0 if you wish to have the view angle centered.
+- The options `yaw` and `pitch` in the section `spawn_module.spawn.location` determine the angle of view of the player when teleporting to the spawn point. You can leave them both at 0 if you wish to have the view angle centered.
