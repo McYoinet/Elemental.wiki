@@ -9,6 +9,8 @@ As of right now, there are five modules:
 - **Spawn:** Features related to the spawn location and actions to be performed when a player joins or quits the server.
 - **Teleport:** Features related to teleportation of players.
 
+You can use any **PlaceholderAPI** variable in any part of the plugin.
+
 ## Core module
 
 **Note:** This module can not be disabled.
