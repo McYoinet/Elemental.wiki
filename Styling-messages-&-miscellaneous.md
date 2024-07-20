@@ -25,3 +25,14 @@ The following table contains a list of tags and their legacy code for those who 
 | `<u>` | `&n` |
 | `<st>` | `&m` |
 | `<obf>` | `&k` |
+| `<reset>` | `&r` |
+
+There are also new tags that don't correlate with any legacy code. The most basic are the following.
+
+| MiniMessage tag | Description |
+| --------------- | ----------- |
+| `<#FFFFFF>` | Usage of hexadecimal color codes in text. |
+| `<rainbow:starting color>` | Creates a text with a rainbow color effect. |
+| `<gradient:starting color:ending color>` | Creates a gradient color effect. |
+
+MiniMessage also supports a ton of other features like executing actions on certain events, such as click or hover. Check their guide for format to see its full capabilities.
