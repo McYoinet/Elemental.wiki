@@ -58,3 +58,14 @@ Features related to the manipulation of player's data. You can customize the mes
 | `/xp <action> <amount> [player]` | `elemental.xp` `elemental.xp.others` | Changes the experience level of a player. List of actions: `add`, `set`, `remove` |
 | `/playerinfo [player]` | `elemental.playerinfo` | Shows information about a player. As every other message, this supports **PlaceholderAPI's** placeholders. |
 | `/nick <action> [player/nickname] [player/nickname]` | `elemental.nickname` `elemental.nickname.set.self` `elemental.nickname.get.self` `elemental.nickname.get.others` `elemental.nickname.set.others` `elemental.nickname.get.list` | Changes the display-name (nickname) of a player. List of actions: `set`, `get`, `clear`, `list`. Using the `get` you can get both the nickname of a player through their real name, or the real name of a player through their nickname. Use the `list` option alone to see a list of players using a nickname. |
+
+## Server control
+
+Features related to displaying server information. You can customize the messages of this module in the `server_control.yml` file.
+
+### Commands
+
+| Command | Permission node | Description |
+| ------- | --------------- | ----------- |
+| `/broadcast <message>` | `elemental.broadcast` | Broadcasts a message for the whole server. |
+| `/list [page]` | `elemental.list` | Gets a list of the online players. |
