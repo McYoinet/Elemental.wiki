@@ -50,3 +50,6 @@ Features related to the manipulation of player's data. You can customize the mes
 | `/lastdeath [player]` | `elemental.lastdeath` `elemental.lastdeath.others` | Shows the last death location of a player. |
 | `/getpos [player]` | `elemental.getpos` `elemental.getpos.others` | Shows the current coordinates of a player. |
 | `/clearinventory [player]` | `elemental.clearinventory` `elemental.clearinventory.others` | Deletes the inventory of a player. |
+| `/clearinventory [player]` | `elemental.clearinventory` `elemental.clearinventory.others` | Deletes the inventory of a player. |
+| `/clearinventory [player]` | `elemental.clearinventory` `elemental.clearinventory.others` | Deletes the inventory of a player. |
+| `/clearinventory [player]` | `elemental.clearinventory` `elemental.clearinventory.others` | Deletes the inventory of a player. |
