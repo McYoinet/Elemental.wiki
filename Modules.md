@@ -1,3 +1,14 @@
+## Modules
+
+Elemental's features are divided into modules that can be enabled or disabled in the configuration file `modules.yml`. If a module is disabled, its related commands and events won't be registered and as such, it is important to remember to restart the server after making a change in the `modules.yml` file.
+
+As of right now, there are five modules:
+- **Core:** This module can not be disabled. It loads basic functionalities of the plugin.
+- **Player control:** Features related to the manipulation of player's data.
+- **Server control:** Features related to displaying server information. 
+- **Spawn:** Features related to the spawn location and actions to be performed when a player joins or quits the server.
+- **Teleport:** Features related to teleportation of players.
+
 ## Core module
 
 **Note:** This module can not be disabled.
