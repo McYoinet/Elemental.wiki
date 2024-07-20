@@ -19,7 +19,9 @@ Before continuing, it could be useful to read this little section about how perm
 - The second part, `<permission>` is the general permission and it represents what the permission node is used for. It grants general access to its related command or action.
 - The third part, `<specification>` represents a specific use case for the permission node, a "subpermission". It's important to remember that a player has to have the general permission in order to use the specific subpermission. For example, if a player has the permission `elemental.nickname.set.self` but doesn't have the `elemental.nickname` permission, they won't be able to execute any nickname related commands at all.
 
-You'll find that many of Elemental's permission nodes end 
+You'll find that many of Elemental's permission nodes end with `.others`. This means that, unless they have the `elemental.<permission>.others` permission, they won't be able to execute the permission's related commands against other players.
+
+Finally, Elemental supports wildcard permissions such as `elemental.*` to grant total access to all features or to certain permissions that can have various subpermissions.
 
 ## Core module
 
