@@ -8,8 +8,3 @@ Welcome to the Elemental wiki! Here you can learn to use and customize the plugi
 - [Commands & Permissions](https://github.com/McYoinet/Elemental/wiki/Commands-&-Permissions): List of commands and permissions of the plugin.
 - [Modules](https://github.com/McYoinet/Elemental/wiki/Modules): Learn how Elemental's features are divided into modules, and how to use their configuration files.
 - [Styling messages](https://github.com/McYoinet/Elemental/wiki/Styling-messages): A brief guide on how to style messages using MiniMessage's tags.
-
-## Reporting bugs and requesting features
-
-- Create an [issue](https://github.com/McYoinet/Elemental/issues)
-- Join my [Discord server](https://discord.gg/fkmKSXUBZ4)
