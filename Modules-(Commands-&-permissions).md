@@ -90,7 +90,7 @@ Features related to teleportation of players. You can customize the messages of 
 
 | Command | Permission node | Description |
 | ------- | --------------- | ----------- |
-| `/tp <player | target> [target]` | `elemental.teleport` `elemental.teleport.others` | Teleports a player to the desired target, be it another player or a set of coordinates. |
+| `/tp <player / target> [target]` | `elemental.teleport` `elemental.teleport.others` | Teleports a player to the desired target, be it another player or a set of coordinates. |
 | `/rtp [player]` | `elemental.teleport.random` | Teleports a player to another random player. There must be at least 3 online players for this command to be usable. |
 | `/tpa <action> <player>` | `elemental.teleport.request` | Manages teleportation requests. List of actions: `send`, `accept`, `deny`, `cancel` |
 | `/back` | `elemental.teleport.back` | Teleports the player to their last death location. |
