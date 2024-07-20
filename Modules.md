@@ -55,6 +55,6 @@ Features related to the manipulation of player's data. You can customize the mes
 | `/fly [player]` | `elemental.fly` `elemental.fly.others` | Toggles the flight mode of a player. |
 | `/god [player]` | `elemental.god` `elemental.god.others` | Toggles the invulnerability of a player to damage and hostile mobs. |
 | `/speed <amount> [player]` | `elemental.speed` `elemental.speed.others` | Changes the speed of a player (default for walking is `2` and for flying is `1}`. |
-| `/xp <action> <amount> [player]` | `elemental.xp` `elemental.xp.others` | Deletes the inventory of a player. |
-| `/playerinfo [player]` | `elemental.playerinfo` | Deletes the inventory of a player. |
-| `/nick <action> [player/nickname] [player/nickname]` | `elemental.nickname` `elemental.nickname.set.self` `elemental.nickname.get.self` `elemental.nickname.get.others` `elemental.nickname.set.others` `elemental.nickname.get.list` | Deletes the inventory of a player. |
+| `/xp <action> <amount> [player]` | `elemental.xp` `elemental.xp.others` | Changes the experience level of a player. List of actions: `add`, `set`, `remove` |
+| `/playerinfo [player]` | `elemental.playerinfo` | Shows information about a player. As every other message, this supports **PlaceholderAPI's** placeholders. |
+| `/nick <action> [player/nickname] [player/nickname]` | `elemental.nickname` `elemental.nickname.set.self` `elemental.nickname.get.self` `elemental.nickname.get.others` `elemental.nickname.set.others` `elemental.nickname.get.list` | Changes the display-name (nickname) of a player. List of actions: `set`, `get`, `clear`, `list`. Using the `get` you can get both the nickname of a player through their real name, or the real name of a player through their nickname. Use the `list` option alone to see a list of players using a nickname. |
