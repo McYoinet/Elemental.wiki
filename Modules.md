@@ -11,6 +11,16 @@ As of right now, there are five modules:
 
 You can use any **PlaceholderAPI** variable in any part of the plugin.
 
+## Permission nomenclature
+
+Before continuing, it could be useful to read this little section about how permissions work. Elemental handles permissions like the vast majority of other plugins, following the general structure of `elemental.<permission>.<specification>`.
+
+- The first part, `elemental`, is always the same in every permission node of Elemental. It is the general prefix to indicate a permission belongs to this plugin.
+- The second part, `<permission>` is the general permission and it represents what the permission node is used for. It grants general access to its related command or action.
+- The third part, `<specification>` represents a specific use case for the permission node, a "subpermission". It's important to remember that a player has to have the general permission in order to use the specific subpermission. For example, if a player has the permission `elemental.nickname.set.self` but doesn't have the `elemental.nickname` permission, they won't be able to execute any nickname related commands at all.
+
+You'll find that many of Elemental's permission nodes end 
+
 ## Core module
 
 **Note:** This module can not be disabled.
