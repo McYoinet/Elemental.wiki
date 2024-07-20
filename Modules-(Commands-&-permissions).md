@@ -46,7 +46,7 @@ Features related to the manipulation of player's data. You can customize the mes
 | ------- | --------------- | ----------- |
 | `/gamemode <gamemode> [player]` | `elemental.gamemode` `elemental.gamemode.others` | Changes the gamemode of a player. |
 | `/lastdeath [player]` | `elemental.lastdeath` `elemental.lastdeath.others` | Shows the last death location of a player. |
-| `/getpos [player]` | `elemental.getpos` `elemental.getpos.others` | Shows the current coordinates of a player. |
+| `/getpos [player]` | `elemental.getpos` `elemental.getpos.others` `elemental.getpos.bypass` `elemental.getpos.ignorebypass` | Shows the current coordinates of a player. Players' location with the `elemental.getpos.bypass` permission will not be shown, only those with the permission `elemental.getpos.ignorebypass` will be able to see it. |
 | `/clearinventory [player]` | `elemental.clearinventory` `elemental.clearinventory.others` | Deletes the inventory of a player. |
 | `/feed [player]` | `elemental.feed` `elemental.feed.others` | Sets the food level of a player to the maximum. |
 | `/heal [player]` | `elemental.heal` `elemental.heal.others` | Sets the health level of a player to the maximum. |
@@ -82,3 +82,17 @@ Features related to the spawn location and actions to be performed when a player
 ### Configuration
 - Use the `spawn_module.spawn.force_on_join` configuration option to toggle whether a player should be automatically teleported to the spawn point when they join the server (value `true`), or if they should stay at their last location before quitting (value `false`).
 - The options `yaw` and `pitch` in the section `spawn_module.spawn.location` determine the angle of view of the player when teleporting to the spawn point. You can leave them both at 0 if you wish to have the view angle centered.
+
+## Spawn
+
+Features related to teleportation of players. You can customize the messages of this module in the `teleport.yml` file.
+
+### Commands
+
+| Command | Permission node | Description |
+| ------- | --------------- | ----------- |
+| `/tp <player | target> [target]` | `elemental.teleport` `elemental.teleport.others` | Teleports a player to the desired target, be it another player or a set of coordinates. |
+| `/rtp [player]` | `elemental.teleport.random` | Teleports a player to another random player. There must be at least 3 online players for this command to be usable. |
+| `/tpa <action> <player>` | `elemental.teleport.request` | Manages teleportation requests. List of actions: `send`, `accept`, `deny`, `cancel` |
+| `/back` | `elemental.teleport.back` | Teleports the player to their last death location. |
+| `/world <world>` | `elemental.teleport.random` | Teleports the player to the specified world. |
