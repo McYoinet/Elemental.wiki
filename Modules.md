@@ -1,5 +1,3 @@
-## Modules
-
 Elemental's features are divided into modules that can be enabled or disabled in the configuration file `modules.yml`. If a module is disabled, its related commands and events won't be registered and as such, it is important to remember to restart the server after making a change in the `modules.yml` file.
 
 As of right now, there are five modules:
