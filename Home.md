@@ -6,4 +6,4 @@ Welcome to the Elemental wiki! Here you can learn to use and customize the plugi
 ## Wiki sections
 
 - [Modules](https://github.com/McYoinet/Elemental/wiki/Modules): Learn how Elemental's features are divided into modules, and how to use their configuration files. This page includes a list of commands and permissions.
-- [Styling messages & miscellaneous](https://github.com/McYoinet/Elemental/wiki/Styling-messages): A brief guide on how to style messages using MiniMessage's tags.
+- [Styling messages & miscellaneous](https://github.com/McYoinet/Elemental/wiki/Styling-messages-&-miscellaneous): A brief guide on how to style messages using MiniMessage's tags.
